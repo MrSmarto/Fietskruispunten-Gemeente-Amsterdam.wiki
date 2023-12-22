@@ -1,4 +1,3 @@
-# Welkom bij de Wiki van het Fietskruispunten Gemeente Amsterdam Project
 
 Deze Wiki dient als de centrale hub voor alle informatie, documentatie, en voortgangsrapportages van het Fietskruispunten Gemeente Amsterdam project. Dit project, uitgevoerd als het eindproject van onze minor Information Design, is een samenwerking tussen Thijmen, Kars, en Shawn. Ons doel is het ontwikkelen van een interactieve kaart die real-time de drukte op de fietskruispunten binnen Amsterdam visualiseert en zowel specialisten als geïnteresseerden voorziet van waardevolle inzichten in het fietsverkeer.
 
